@@ -25,6 +25,8 @@ from pathlib import Path
 from typing import Dict, Any
 
 
+import utils.transport
+import utils.session
 def generate_unique_id() -> str:
     """Generate a unique ID for Excalidraw elements."""
     return str(uuid.uuid4()).replace('-', '')[:16]
